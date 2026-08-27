@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "name": "arpita debnath",
+      "email": "arpitadebnath065@gmail.com",
+      "salt": "00c4a21518f194660d1553699fc942b9",
+      "passwordHash": "7273d6807884886833c8b676d342592116d8710ae559ef6890f617ac79763bd5c55a84a0c96e25003238f6f3a1284109223c0b6519d7c0e261ae35f9da243210",
+      "createdAt": "2026-08-27T16:19:21.394Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat_food",
+      "name": "Food",
+      "type": "expense"
+    },
+    {
+      "id": "cat_transport",
+      "name": "Transport",
+      "type": "expense"
+    },
+    {
+      "id": "cat_shopping",
+      "name": "Shopping",
+      "type": "expense"
+    },
+    {
+      "id": "cat_education",
+      "name": "Education",
+      "type": "expense"
+    },
+    {
+      "id": "cat_entertainment",
+      "name": "Entertainment",
+      "type": "expense"
+    },
+    {
+      "id": "cat_salary",
+      "name": "Salary",
+      "type": "income"
+    },
+    {
+      "id": "cat_freelance",
+      "name": "Freelance",
+      "type": "income"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "303b79b1-101b-494c-a19f-8708ed3b1f68",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "expense",
+      "amount": 5000,
+      "category": "Food",
+      "description": "",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "f68445fc-d7ce-4d48-9242-cbf13f314b5b",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "expense",
+      "amount": 2000,
+      "category": "Shopping",
+      "description": "",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "06b3c6de-a85b-4ec7-92d3-3643e3df32b2",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "income",
+      "amount": 1000,
+      "category": "Salary",
+      "description": "",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "a2fe19c6-3222-4809-9fd1-b4ed52161c74",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "expense",
+      "amount": 2000,
+      "category": "Entertainment",
+      "description": "",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "e9a639e4-13d9-4c97-98ee-1655116fff58",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "expense",
+      "amount": 1000,
+      "category": "Shopping",
+      "description": "",
+      "date": "2026-08-27"
+    },
+    {
+      "id": "f60a9d15-0264-4a58-bece-a2a1c1113a41",
+      "userId": "a42425e0-37bc-4dc6-9e79-a121149915b3",
+      "type": "expense",
+      "amount": 500,
+      "category": "Food",
+      "description": "",
+      "date": "2026-08-27"
+    }
+  ],
+  "budgets": []
+}
